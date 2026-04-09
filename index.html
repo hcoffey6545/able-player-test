@@ -4,22 +4,29 @@
   <meta charset="UTF-8">
   <title>Able Player Test</title>
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ableplayer@4.5.4/build/ableplayer.min.css">
+  <!-- Required dependency -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <!-- Optional, but recommended -->
+  <script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.1/dist/js.cookie.min.js"></script>
+
+  <!-- Able Player -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ableplayer@4.5.4/build/ableplayer.min.css" type="text/css">
   <script src="https://cdn.jsdelivr.net/npm/ableplayer@4.5.4/build/ableplayer.min.js"></script>
 </head>
 <body>
 
 <h2>Accessible Video Example</h2>
 
-<video data-able-player
-       data-youtube-id="8ImtbHTX9gc">
-
+<video id="video1"
+       data-able-player
+       data-youtube-id="8ImtbHTX9gc"
+       preload="auto">
   <track kind="captions"
          src="https://hcoffey6545.github.io/able-player-test/catcaptions.vtt"
          srclang="en"
          label="English"
          default>
-
 </video>
 
 </body>

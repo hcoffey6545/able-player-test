@@ -2,17 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Able Player Test</title>
 
-  <!-- Required dependency -->
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-
-  <!-- Optional, but recommended -->
   <script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.1/dist/js.cookie.min.js"></script>
 
-  <!-- Able Player -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ableplayer@4.5.4/build/ableplayer.min.css" type="text/css">
-  <script src="https://cdn.jsdelivr.net/npm/ableplayer@4.5.4/build/ableplayer.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ableplayer@4.8.0/build/ableplayer.min.css" type="text/css">
+  <script src="https://cdn.jsdelivr.net/npm/ableplayer@4.8.0/build/ableplayer.min.js"></script>
 </head>
 <body>
 
@@ -21,7 +18,9 @@
 <video id="video1"
        data-able-player
        data-youtube-id="8ImtbHTX9gc"
-       preload="auto">
+       preload="auto"
+       width="800"
+       height="450">
   <track kind="captions"
          src="https://hcoffey6545.github.io/able-player-test/catcaptions.vtt"
          srclang="en"
